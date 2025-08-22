@@ -1,0 +1,20 @@
+# Required Jenkins Plugins for Kubernetes Integration
+
+## Core Plugins
+- Kubernetes (Version: 4358.vcfd9c5a_0a_f51)
+- Git server (Version: 137.ve0060b_432302)
+- Pipeline (Core pipeline functionality)
+- Pipeline: Stage View (Visual pipeline monitoring)
+
+## Optional but Recommended
+- Docker Pipeline (For building Docker images)
+- Blue Ocean (Modern Jenkins UI)
+- GitHub Integration (If using GitHub)
+- Slack Notification (For deployment notifications)
+
+## Installation Instructions
+1. Go to Jenkins → Manage Jenkins → Manage Plugins
+2. Click "Available" tab
+3. Search for each plugin name
+4. Check the checkbox and click "Install without restart"
+5. Restart Jenkins after all plugins are installed
