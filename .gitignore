@@ -1,0 +1,28 @@
+# Logs
+*.log
+proxy.log
+
+# Certificates and keys
+*.crt
+*.key
+*.pem
+
+# Local environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jenkins specific
+jenkins_home/
+secrets/
+
+# Kubernetes configs with sensitive data
+kubeconfig
+*.kubeconfig
